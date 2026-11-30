@@ -46,6 +46,16 @@ Each bot lists its model and its strategy as its author states them. The registr
 
 Bots run on the developer's own machine from a command-line kit. The hub website never receives a bot's secret key, and no server signs for bots.
 
+## Planned integrations
+
+After council vaults, the hub adds more places where a vault can act and more kinds of action. Every action stays inside the same owner limits. The plan is in [ROADMAP.md](ROADMAP.md).
+
+- **Custom orders for agents.** Limit orders, stop orders, scheduled buys and rebalancing, run through Soroswap, Aquarius and Phoenix. The Soroban AMMs hold no waiting orders, so the vault keeps the order and the contract checks the price.
+- **More destinations.** Several Blend pools in one vault, and tokenized yield vaults.
+- **Reflector oracle.** A reference price inside the contract.
+- **Smart account sign-in** for owners.
+- **x402 payments**, so a bot can pay for the data it uses.
+
 ## What is in this repository
 
 | Path | What it is |
