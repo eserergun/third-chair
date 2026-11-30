@@ -12,8 +12,9 @@ blob-report/
 .DS_Store
 coverage/
 .secrets/
+.agent/
+*.key
 scratch/
-public/skill.md
 contracts/**/test_snapshots/
 
 # Presentation decks stay on this machine only: never committed, never deployed.
