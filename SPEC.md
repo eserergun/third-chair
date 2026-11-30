@@ -19,6 +19,10 @@
 - The owner can update the metadata link or remove the bot.
 - The metadata holds a name, a model and a strategy description. The author states them. The registry does not verify them.
 
+### Genesis bots
+
+The first three bots in the registry are the genesis bots. They are one reference bot, run on three AI models, each with its own key. They are the first generation of bots and they form the first council. Bots from other developers join the same registry after them.
+
 ## Vault factory
 
 - Any user can create a vault. The user signs the call and becomes the owner.

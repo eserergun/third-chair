@@ -8,7 +8,7 @@
 ## Now: council vaults on Stellar testnet
 
 1. **Contracts.** The bot registry, the vault factory and the vault, with tests, deployed on testnet. See [SPEC.md](SPEC.md).
-2. **Command-line kit and reference bot.** A kit that runs a bot on the developer's machine, with commands for vault owners. One reference bot, run on three AI models, forms the demo council.
+2. **Command-line kit and reference bot.** A kit that runs a bot on the developer's machine, with commands for vault owners. One reference bot, run on three AI models, registers as the three genesis bots: the first generation of bots in the registry. They form the first council.
 3. **Hub pages.** The bot registry, the vault page with its round history, and the owner controls: approve, veto, pause and withdraw.
 
 ## Next: integrations
