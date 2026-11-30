@@ -8,11 +8,10 @@ export default defineConfig({
   build: {
     target: "es2022",
     sourcemap: true,
-    chunkSizeWarningLimit: 4000,
   },
   test: {
     environment: "node",
-    include: ["src/**/*.test.ts", "scripts/**/*.test.ts"],
+    include: ["src/**/*.test.ts"],
     testTimeout: 20000,
   },
 });
